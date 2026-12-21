@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="How Bew brews data, drawn as milk tea: extract the leaves with Python and Airflow, load into an Apache Iceberg lakehouse queried by Trino, transform with dbt and SQL, then serve in Superset with OpenMetadata keeping the labels honest">
+  <style>
+    .serif{font-family:Georgia,'Iowan Old Style','Palatino Linotype',serif}
+    .round{font-family:ui-rounded,'SF Pro Rounded','Segoe UI','Helvetica Neue',Arial,sans-serif}
+    .bob{animation:bob 3s ease-in-out infinite}.bob.b{animation-delay:.75s}.bob.c{animation-delay:1.5s}.bob.d{animation-delay:2.25s}
+    @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+    .steam{fill:none;stroke:#C9A882;stroke-width:3.5;stroke-linecap:round;opacity:0;animation:steam 3.2s ease-in-out infinite}
+    .steam.b{animation-delay:1.6s}
+    @keyframes steam{0%{opacity:0;transform:translateY(6px)}30%{opacity:.8}100%{opacity:0;transform:translateY(-22px)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#EADBC6"/></pattern>
+    <path id="straw" d="M200 220 C 290 300, 360 300, 450 220 S 610 140, 750 220 S 910 300, 1000 220"/>
+  </defs>
+  <rect width="1200" height="400" rx="28" fill="#FBF4E9"/>
+  <rect width="1200" height="400" rx="28" fill="url(#dots)"/>
+
+  <text x="600" y="58" text-anchor="middle" class="serif" font-size="34" fill="#4A3628">how I brew data</text>
+  <text x="600" y="88" text-anchor="middle" class="round" font-size="17" fill="#A07A55">raw leaves in, a clean cup out, every single morning</text>
+
+  <!-- the straw that joins the stations -->
+  <use href="#straw" fill="none" stroke="#EAD7BF" stroke-width="18" stroke-linecap="round"/>
+  <use href="#straw" fill="none" stroke="#F6EBDC" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 16"/>
+  <g fill="#4A3628">
+    <circle r="7"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#straw"/></animateMotion></circle>
+    <circle r="7"><animateMotion dur="6s" begin="-1.5s" repeatCount="indefinite"><mpath href="#straw"/></animateMotion></circle>
+    <circle r="7"><animateMotion dur="6s" begin="-3s" repeatCount="indefinite"><mpath href="#straw"/></animateMotion></circle>
+    <circle r="7"><animateMotion dur="6s" begin="-4.5s" repeatCount="indefinite"><mpath href="#straw"/></animateMotion></circle>
+  </g>
+
+  <!-- 1 EXTRACT: leaf jar -->
+  <g transform="translate(150,0)">
+    <g class="bob">
+      <rect x="-42" y="140" width="84" height="16" rx="6" fill="#9DB38A"/>
+      <rect x="-38" y="156" width="76" height="96" rx="16" fill="#FFFDF8" stroke="#E7D3B8" stroke-width="3"/>
+      <g fill="#8FA97B">
+        <path d="M-20 230 q10 -24 26 -14 q-8 22 -26 14 Z"/>
+        <path d="M2 210 q14 -20 26 -6 q-12 18 -26 6 Z"/>
+        <path d="M-24 196 q8 -18 22 -10 q-6 16 -22 10 Z"/>
+        <path d="M6 238 q12 -14 22 -2 q-10 12 -22 2 Z"/>
+      </g>
+      <rect x="-26" y="168" width="52" height="18" rx="4" fill="#F4E3CB"/>
+      <text y="181" text-anchor="middle" class="round" font-size="11" fill="#6E5644">raw</text>
+    </g>
+    <text y="300" text-anchor="middle" class="serif" font-size="24" fill="#4A3628">extract</text>
+    <text y="324" text-anchor="middle" class="round" font-size="14" fill="#8C6E57">APIs, PDFs, audio, DBs</text>
+    <rect x="-78" y="340" width="156" height="30" rx="15" fill="#E3EBD9"/>
+    <text y="360" text-anchor="middle" class="round" font-size="14" fill="#5E7350">Python · Airflow</text>
+  </g>
+
+  <!-- 2 LOAD: teapot -->
+  <g transform="translate(450,0)">
+    <g class="bob b">
+      <path class="steam" d="M-44 150 q-8 -10 0 -20 q8 -10 0 -20"/>
+      <path class="steam b" d="M-30 150 q-8 -10 0 -20 q8 -10 0 -20"/>
+      <ellipse cx="0" cy="205" rx="56" ry="46" fill="#E8A23B"/>
+      <path d="M-54 190 q-30 -6 -44 -40 q14 8 30 14" fill="none" stroke="#E8A23B" stroke-width="12" stroke-linecap="round"/>
+      <path d="M52 180 q36 4 30 30 q-4 22 -30 20" fill="none" stroke="#D88F2A" stroke-width="10" stroke-linecap="round"/>
+      <ellipse cx="0" cy="160" rx="34" ry="10" fill="#D88F2A"/>
+      <circle cx="0" cy="148" r="8" fill="#D88F2A"/>
+      <path d="M-40 212 h80" stroke="#FBE2B4" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 12"/>
+      <circle cx="-14" cy="200" r="3.2" fill="#4A3628"/><circle cx="14" cy="200" r="3.2" fill="#4A3628"/>
+      <path d="M-5 206 q5 5 10 0" stroke="#4A3628" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    </g>
+    <text y="300" text-anchor="middle" class="serif" font-size="24" fill="#4A3628">load</text>
+    <text y="324" text-anchor="middle" class="round" font-size="14" fill="#8C6E57">into the lakehouse pot</text>
+    <rect x="-96" y="340" width="192" height="30" rx="15" fill="#FBE7C4"/>
+    <text y="360" text-anchor="middle" class="round" font-size="14" fill="#9A6A1E">Apache Iceberg · Trino</text>
+  </g>
+
+  <!-- 3 TRANSFORM: strainer -->
+  <g transform="translate(750,0)">
+    <g class="bob c">
+      <path d="M-50 150 h100 a50 50 0 0 1 -100 0 Z" fill="#FFFDF8" stroke="#E7D3B8" stroke-width="3"/>
+      <g fill="#E7D3B8">
+        <circle cx="-26" cy="166" r="3"/><circle cx="-8" cy="166" r="3"/><circle cx="10" cy="166" r="3"/><circle cx="28" cy="166" r="3"/>
+        <circle cx="-17" cy="182" r="3"/><circle cx="1" cy="182" r="3"/><circle cx="19" cy="182" r="3"/>
+      </g>
+      <rect x="50" y="146" width="56" height="8" rx="4" fill="#C79E77"/>
+      <path d="M0 202 v16" stroke="#D9AE82" stroke-width="5" stroke-linecap="round" stroke-dasharray="4 8">
+        <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1s" repeatCount="indefinite"/>
+      </path>
+      <ellipse cx="0" cy="240" rx="34" ry="10" fill="#D9AE82"/>
+    </g>
+    <text y="300" text-anchor="middle" class="serif" font-size="24" fill="#4A3628">transform</text>
+    <text y="324" text-anchor="middle" class="round" font-size="14" fill="#8C6E57">steep, strain, test</text>
+    <rect x="-66" y="340" width="132" height="30" rx="15" fill="#F7DDD4"/>
+    <text y="360" text-anchor="middle" class="round" font-size="14" fill="#9A5A48">dbt · SQL</text>
+  </g>
+
+  <!-- 4 SERVE: cup with a label -->
+  <g transform="translate(1050,0)">
+    <g class="bob d">
+      <path d="M-36 140 h72 l-8 112 h-56 Z" fill="#FFFDF8" stroke="#E7D3B8" stroke-width="3"/>
+      <path d="M-33 168 h66 l-6 84 h-54 Z" fill="#D9AE82"/>
+      <g fill="#4A3628"><circle cx="-14" cy="240" r="5"/><circle cx="0" cy="244" r="5"/><circle cx="14" cy="240" r="5"/><circle cx="-7" cy="232" r="5"/><circle cx="8" cy="232" r="5"/></g>
+      <!-- tiny bar chart on the cup sleeve -->
+      <rect x="-24" y="184" width="48" height="30" rx="5" fill="#FBF4E9"/>
+      <rect x="-17" y="200" width="7" height="10" rx="1.5" fill="#9DB38A"/>
+      <rect x="-5" y="194" width="7" height="16" rx="1.5" fill="#E8A23B"/>
+      <rect x="7" y="189" width="7" height="21" rx="1.5" fill="#E88E7A"/>
+      <!-- label tag -->
+      <path d="M36 150 q20 -6 26 10" fill="none" stroke="#C79E77" stroke-width="2"/>
+      <rect x="50" y="158" width="38" height="22" rx="5" fill="#F4E3CB" transform="rotate(10 69 169)"/>
+      <text x="69" y="174" text-anchor="middle" class="round" font-size="10" fill="#6E5644" transform="rotate(10 69 169)">tag</text>
+    </g>
+    <text y="300" text-anchor="middle" class="serif" font-size="24" fill="#4A3628">serve</text>
+    <text y="324" text-anchor="middle" class="round" font-size="14" fill="#8C6E57">dashboards, with labels</text>
+    <rect x="-112" y="340" width="224" height="30" rx="15" fill="#F4E3CB"/>
+    <text y="360" text-anchor="middle" class="round" font-size="14" fill="#6E5644">Superset · OpenMetadata</text>
+  </g>
+</svg>

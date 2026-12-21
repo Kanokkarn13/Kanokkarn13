@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 40" width="1200" height="40" role="img" aria-label="a row of crochet stitches">
+  <defs>
+    <pattern id="st" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M6 20 q14 -16 28 0 q-14 16 -28 0 Z" fill="none" stroke="#E7C3A8" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="560" height="40" fill="url(#st)"/>
+  <rect x="640" y="0" width="560" height="40" fill="url(#st)"/>
+  <path d="M600 30 c-14 -10 -20 -18 -12 -24 c5 -4 10 -1 12 3 c2 -4 7 -7 12 -3 c8 6 2 14 -12 24 Z" fill="#F2A08C"/>
+</svg>

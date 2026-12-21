@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-label="A little shop awning with a sign that says 谢谢光临, thanks for stopping by">
+  <style>
+    .serif{font-family:Georgia,'Iowan Old Style','Palatino Linotype',serif}
+    .han{font-family:'Noto Serif SC','Songti SC','SimSun','STSong',serif}
+    .round{font-family:ui-rounded,'SF Pro Rounded','Segoe UI','Helvetica Neue',Arial,sans-serif}
+    .sign{transform-origin:600px 96px;animation:sway 4s ease-in-out infinite}
+    @keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+    .lamp{animation:glow 2.6s ease-in-out infinite}.lamp.b{animation-delay:1.3s}
+    @keyframes glow{0%,100%{opacity:1}50%{opacity:.55}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <defs><clipPath id="card"><rect width="1200" height="230" rx="28"/></clipPath></defs>
+  <rect width="1200" height="230" rx="28" fill="#FBF4E9"/>
+  <!-- awning scallops -->
+  <g clip-path="url(#card)">
+  <g>
+    <rect x="0" y="0" width="1200" height="40" fill="#F2B8A8"/>
+    <g fill="#F2B8A8">
+      <path d="M0 40 a30 30 0 0 0 60 0 Z"/><path d="M120 40 a30 30 0 0 0 60 0 Z"/><path d="M240 40 a30 30 0 0 0 60 0 Z"/><path d="M360 40 a30 30 0 0 0 60 0 Z"/><path d="M480 40 a30 30 0 0 0 60 0 Z"/><path d="M600 40 a30 30 0 0 0 60 0 Z"/><path d="M720 40 a30 30 0 0 0 60 0 Z"/><path d="M840 40 a30 30 0 0 0 60 0 Z"/><path d="M960 40 a30 30 0 0 0 60 0 Z"/><path d="M1080 40 a30 30 0 0 0 60 0 Z"/>
+    </g>
+    <g fill="#FFF3EA">
+      <rect x="60" y="0" width="60" height="40"/><rect x="180" y="0" width="60" height="40"/><rect x="300" y="0" width="60" height="40"/><rect x="420" y="0" width="60" height="40"/><rect x="540" y="0" width="60" height="40"/><rect x="660" y="0" width="60" height="40"/><rect x="780" y="0" width="60" height="40"/><rect x="900" y="0" width="60" height="40"/><rect x="1020" y="0" width="60" height="40"/><rect x="1140" y="0" width="60" height="40"/>
+      <path d="M60 40 a30 30 0 0 0 60 0 Z"/><path d="M180 40 a30 30 0 0 0 60 0 Z"/><path d="M300 40 a30 30 0 0 0 60 0 Z"/><path d="M420 40 a30 30 0 0 0 60 0 Z"/><path d="M540 40 a30 30 0 0 0 60 0 Z"/><path d="M660 40 a30 30 0 0 0 60 0 Z"/><path d="M780 40 a30 30 0 0 0 60 0 Z"/><path d="M900 40 a30 30 0 0 0 60 0 Z"/><path d="M1020 40 a30 30 0 0 0 60 0 Z"/><path d="M1140 40 a30 30 0 0 0 60 0 Z"/>
+    </g>
+  </g>
+  </g>
+  <!-- lanterns -->
+  <g transform="translate(250,70)">
+    <path d="M0 0 v14" stroke="#8C6E57" stroke-width="2"/>
+    <ellipse class="lamp" cy="40" rx="22" ry="28" fill="#E88E7A"/>
+    <rect x="-10" y="10" width="20" height="5" rx="2" fill="#C79E77"/><rect x="-10" y="66" width="20" height="5" rx="2" fill="#C79E77"/>
+    <path d="M0 71 v14" stroke="#E8A23B" stroke-width="3"/>
+  </g>
+  <g transform="translate(950,70)">
+    <path d="M0 0 v14" stroke="#8C6E57" stroke-width="2"/>
+    <ellipse class="lamp b" cy="40" rx="22" ry="28" fill="#E88E7A"/>
+    <rect x="-10" y="10" width="20" height="5" rx="2" fill="#C79E77"/><rect x="-10" y="66" width="20" height="5" rx="2" fill="#C79E77"/>
+    <path d="M0 71 v14" stroke="#E8A23B" stroke-width="3"/>
+  </g>
+  <!-- hanging sign -->
+  <g class="sign">
+    <path d="M540 70 L600 96 L660 70" fill="none" stroke="#8C6E57" stroke-width="2"/>
+    <rect x="470" y="96" width="260" height="84" rx="14" fill="#4A3628"/>
+    <rect x="480" y="106" width="240" height="64" rx="9" fill="none" stroke="#C79E77" stroke-width="1.5" stroke-dasharray="4 5"/>
+    <text x="600" y="148" text-anchor="middle" class="han" font-size="34" fill="#FBE2B4" letter-spacing="8">谢谢光临</text>
+  </g>
+  <text x="600" y="214" text-anchor="middle" class="round" font-size="16" fill="#A07A55">thanks for stopping by, come back for a refill ♡</text>
+</svg>
